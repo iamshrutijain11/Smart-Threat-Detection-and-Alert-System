@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+opencv-python
+ultralytics
+numpy
+motor
+python-dotenv
+aiofiles
+websockets
+pymongo
+certifi
+python-multipart
+mediapipe
